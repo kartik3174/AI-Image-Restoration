@@ -1,0 +1,6 @@
+{
+  "name": "Semiconductor SEM Image Restoration",
+  "description": "AI-based restoration platform for degraded semiconductor inspection SEM images with DnCNN & SRCNN PyTorch models, speckle noise removal, super-resolution, live PSNR/SSIM evaluation, and full hackathon code export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
